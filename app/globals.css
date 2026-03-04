@@ -19,16 +19,16 @@ body {
   font-family: var(--font-app-body), "DM Sans", "Segoe UI", sans-serif;
 }
 
-.mcmillian-site h1,
-.mcmillian-site h2,
-.mcmillian-site h3,
-.mcmillian-site h4,
-.mcmillian-site h5,
-.mcmillian-site h6,
-.mcmillian-site .font-black,
-.mcmillian-site .font-extrabold,
-.mcmillian-site .brand-display,
-.mcmillian-site .uppercase {
+.alvarez-site h1,
+.alvarez-site h2,
+.alvarez-site h3,
+.alvarez-site h4,
+.alvarez-site h5,
+.alvarez-site h6,
+.alvarez-site .font-black,
+.alvarez-site .font-extrabold,
+.alvarez-site .brand-display,
+.alvarez-site .uppercase {
   font-family: var(--font-app-display), "Montserrat", "Segoe UI", sans-serif;
 }
 
@@ -110,7 +110,7 @@ details[open]>*:not(summary) {
 }
 
 .card-glow:hover {
-  box-shadow: 0 0 30px rgba(234, 88, 12, 0.1), 0 8px 32px rgba(0, 0, 0, 0.25);
+  box-shadow: 0 0 30px rgba(14, 165, 233, 0.15), 0 8px 32px rgba(0, 0, 0, 0.25);
   transform: translateY(-4px);
 }
 
@@ -118,9 +118,9 @@ details[open]>*:not(summary) {
    ORGANIC SECTION TRANSITIONS
 ═══════════════════════════════════════════ */
 .section-dark {
-  background-color: #111111;
+  background-color: #0c1829;
 }
 
 .section-warm {
-  background-color: #faf8f5;
+  background-color: #f0f7ff;
 }

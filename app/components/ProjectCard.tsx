@@ -102,7 +102,7 @@ export function ProjectCard({
             {/* Content */}
             <div className="p-5 flex-1 flex flex-col justify-between bg-white border-t border-neutral-100">
                 <div>
-                    <h3 className="text-lg font-black text-neutral-900 mb-1 leading-tight group-hover:text-red-800 transition-colors">
+                    <h3 className="text-lg font-black text-neutral-900 mb-1 leading-tight group-hover:text-blue-700 transition-colors">
                         {title}
                     </h3>
                     <div className="flex items-center gap-2">

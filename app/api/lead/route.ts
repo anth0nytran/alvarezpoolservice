@@ -194,11 +194,11 @@ export async function POST(req: Request) {
   }).format(new Date());
   const safeName = name || 'Website Form';
   const safeService = service || 'Website Form';
-  const brandName = 'McMillian Junk Removal';
+  const brandName = 'Alvarez Pool Service';
   const brandAddress = 'Houston, TX';
-  const brandPrimary = '#111111';
-  const brandAccent = '#dc2626';
-  const fromEmail = process.env.LEAD_FROM_EMAIL || 'McMillian Junk Removal <leads@quicklaunchweb.us>';
+  const brandPrimary = '#0c1829';
+  const brandAccent = '#0369a1';
+  const fromEmail = process.env.LEAD_FROM_EMAIL || 'Alvarez Pool Service <leads@quicklaunchweb.us>';
   const subject = `New Lead: ${safeService} | ${safeName}`;
 
   const pageUrlIsDev =
@@ -310,7 +310,7 @@ export async function POST(req: Request) {
       <tr>
         <td style="padding:0 20px 22px;">
           <div style="border-left:4px solid ${brandAccent};padding:12px;background:#f8fafc;border-radius:8px;font-size:12px;color:#475569;line-height:1.5;">
-            This lead came from the McMillian Junk Removal website form.
+            This lead came from the Alvarez Pool Service website form.
             <span style="display:block;margin-top:6px;font-weight:700;color:${brandPrimary};">${brandAddress}</span>
           </div>
         </td>

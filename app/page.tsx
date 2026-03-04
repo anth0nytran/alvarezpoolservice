@@ -9,198 +9,221 @@ import { ProjectCard } from './components/ProjectCard';
 
 // Inline configuration for standalone usage
 const config = {
-  businessName: 'McMillian Junk Removal',
-  businessOwner: 'Andre McMillian',
+  businessName: 'Alvarez Pool Service',
+  businessOwner: 'Juan Alvarez',
   city: 'Houston',
-  address: 'Houston, TX - Serving Harris County & Surrounding Areas',
-  phone: '(832) 721-6206',
-  email: 'mcmillianjunkremoval@yahoo.com',
-  primaryService: 'Junk Removal & Demolition',
-  services: ['Demolition', 'Hoarder House Clean-Out', 'Storage Clean Out', 'Appliance Removal', 'Construction Site Clean Up'],
+  address: 'Houston, TX — Serving Memorial, Bellaire, Pearland & Surrounding Areas',
+  phone: '(832) 489-8941',
+  email: 'jalvarez5500@gmail.com',
+  primaryService: 'Pool Maintenance & Repair',
+  services: ['Pool Maintenance', 'Pool Repair'],
   rating: 5.0,
-  reviewCount: 30,
-  yearsInBusiness: 10,
+  reviewCount: 20,
+  yearsInBusiness: 12,
   ctaPrimary: 'Call Now',
 
-  // Theme: Bold & Clean Junk Removal (Red / Yellow / Black)
+  // Theme: Clean & Premium Pool Service (White / Blue)
   theme: {
     isDark: false,
     colors: {
       pageBg: '#ffffff',
       cardBg: '#ffffff',
-      surfaceBg: '#f3f4f6',
+      surfaceBg: '#f0f7ff',
       textPrimary: '#111827',
       textSecondary: '#4b5563',
       textMuted: '#9ca3af',
-      border: '#e5e7eb',
-      borderLight: '#f9fafb',
-      darkBg: '#111111',
+      border: '#e0e7ef',
+      borderLight: '#f0f7ff',
+      darkBg: '#0c1829',
       darkText: '#f9fafb',
       darkTextMuted: '#d1d5db',
     }
   },
 
-  // Primary: Red (Power, Action, Urgency)
+  // Primary: Deep Blue (Trust, Reliability)
   accent: {
-    name: 'Junk Red',
-    hex: '#dc2626',
-    hoverHex: '#b91c1c'
+    name: 'Pool Blue',
+    hex: '#0369a1',
+    hoverHex: '#075985'
   },
 
-  // Action: Yellow (Attention, CTA)
+  // Action: Sky Blue (Fresh, Water, CTA)
   action: {
-    hex: '#eab308',
-    hoverHex: '#ca8a04'
+    hex: '#0ea5e9',
+    hoverHex: '#0284c7'
   },
 
-  // Secondary Color for headers (Black)
+  // Secondary Color for headers (Dark Navy)
   secondary: {
-    hex: '#111111',
+    hex: '#0c1829',
   },
 
   imagePlaceholders: [
-    { label: 'Before Photo', hint: 'Cluttered space or junk pile' },
-    { label: 'After Photo', hint: 'Clean, cleared-out space' },
-    { label: 'Crew Photo', hint: 'McMillian Junk Removal team on the job' },
+    { label: 'Pool Photo', hint: 'Crystal-clear pool after maintenance' },
+    { label: 'Equipment Photo', hint: 'Pool pump and filter system' },
+    { label: 'Team Photo', hint: 'Alvarez Pool Service team on the job' },
   ],
 
   testimonials: [
     {
-      quote: "Great guys \u2014very polite and courteous. Did an excellent job at my site. Thorough professionals. Would recommend their services \u2014 quick, efficient, punctual and deliver to expectations. Thanks for an awesome job!!",
-      name: "Kamil Noorani",
-      highlight: "Great guys \u2014very polite and courteous.",
-      reviewCount: 1,
-      localGuide: false,
-    },
-    {
-      quote: "If you want flexibility, accountability, professional and quickness you want McMillian. Called on a Tuesday and was able to service me on the very next day. What would have took me hours took him less than a hour. Definitely will be a repeat customer!",
-      name: "Tre'Ana Buckner",
-      highlight: "Flexibility, accountability, professional and quickness.",
-      reviewCount: 23,
-      localGuide: true,
-      photos: 11,
-    },
-    {
-      quote: "If you are in need of a cleanup this is the company to get. They are very detailed in the work they do and when they finish everything is clean. I mean clean.. there is nothing left behind. Everything is picked up cleaned and hauled off.",
-      name: "Ms Areval",
-      highlight: "Very detailed... when they finish everything is clean.",
-      reviewCount: 2,
-      localGuide: false,
-    },
-    {
-      quote: "Really easy to work with, great customer service, he showed up when he said he would, and got the job done! I\u2019m a repeat customer, and I would recommend them to anyone!",
-      name: "Augie C",
-      highlight: "Really easy to work with, great customer service.",
-      reviewCount: 16,
-      localGuide: true,
-      photos: 4,
-    },
-    {
-      quote: "Very professional and dependable. Respectful with good attitude. Excellent work. Gets the job done. Fair pricing.",
-      name: "Tanganoh Tanganoh",
-      highlight: "Very professional and dependable... Fair pricing.",
-      reviewCount: 2,
-      localGuide: false,
-    },
-    {
-      quote: "The hardest working people! I have used them several times and never failed to impress..Thank you",
-      name: "Nhan Nguyen",
-      highlight: "The hardest working people! Never failed to impress.",
-      reviewCount: 3,
-      localGuide: false,
-    },
-    {
-      quote: "Very professional and reliable! Great prices! I definitely use this company again!!",
-      name: "Lindsey Rhyne",
-      highlight: "Very professional and reliable! Great prices!",
-      reviewCount: 1,
-      localGuide: false,
-    },
-    {
-      quote: "Very timely and professional! I would definitely use him again if I need a job done",
-      name: "Regina Dugan",
-      highlight: "Very timely and professional!",
-      reviewCount: 10,
-      localGuide: false,
-    },
-    {
-      quote: "Very reliable and professional work! Would definitely recommend!",
-      name: "Jennifer Howard",
-      highlight: "Very reliable and professional work!",
-      reviewCount: 12,
-      localGuide: false,
-    },
-    {
-      quote: "Great service from the McMillian team. They showed up on time and cleared out everything quickly. I would definitely recommend them to a friend looking for junk removal.",
-      name: "Brian Dunlap",
-      highlight: "Great service from the McMillian team.",
-      reviewCount: 3,
-      localGuide: false,
-    },
-    {
-      quote: "Easy to work with! They were able to get to my junk removal job quickly and handled it without any issues from start to finish.",
-      name: "Jenn Sun",
-      highlight: "Quickly and handled without any issues.",
+      quote: "They are a reliable pool service that shows consistency. They come every week, if they cannot come one day, they come the next day to make sure the service is provided. Responsive to concerns, questions, or inquiries regarding service. They also do pool repairs and have done so expertly, and at a reasonable cost. They are a good pool service, with great customer service and responsiveness and I would recommend them to anyone!",
+      name: "Anne K.",
+      highlight: "Reliable pool service that shows consistency.",
       reviewCount: 14,
       localGuide: true,
-      photos: 15,
     },
     {
-      quote: "Awesome work! They arrived on time and the junk hauling was well done. Cleaned up the area nicely afterwards.",
-      name: "Jose Luis Leal",
-      highlight: "Arrived on time and junk hauling was well done.",
+      quote: "When I needed a one month pool service to cover a vacation Alvarez Pool Service was the first company to respond. Most pool service companies prefer longer commitments. Alvarez was always very fast to respond to any questions I had. When we returned from vacation the pool looked great.",
+      name: "Bruce D.",
+      highlight: "The pool looked great.",
       reviewCount: 6,
       localGuide: false,
-      photos: 1,
     },
     {
-      quote: "The team was very professional & efficient in removing all our unwanted items. Highly recommend their services.",
-      name: "Patricia Calegon",
-      highlight: "Very professional & efficient.",
-      reviewCount: 24,
+      quote: "Juan is responsive via text. He converted our pool to salt water and came back twice to check on it. His pricing for parts & labor was very fair & competitive. We have also hired him to do weekly pool maintenance where his fees are also very competitive.",
+      name: "Valerie L.",
+      highlight: "Pricing for parts & labor was very fair.",
+      reviewCount: 9,
+      localGuide: false,
+    },
+    {
+      quote: "They did an excellent work with pool equipment cleaning and service. They are very knowledgeable and provided good recommendations. Their price and punctuality are a plus as well.",
+      name: "Manuel R.",
+      highlight: "Excellent work with pool equipment.",
+      reviewCount: 3,
+      localGuide: false,
+    },
+    {
+      quote: "Great job. Came with all right tools for electrical and plumbing of the pump. Knowledgeable, courteous. In and out in an hour.",
+      name: "John C.",
+      highlight: "Knowledgeable, courteous. In and out in an hour.",
+      reviewCount: 12,
       localGuide: true,
-      photos: 19,
     },
     {
-      quote: "Excellent customer service. The crew made the whole cleanout process effortless and stress-free.",
-      name: "WTC HOMES INC",
-      highlight: "Excellent customer service.",
+      quote: "Juan has been very accommodating. He explained every steps and sent me updates regularly. He was proactive in regards to pool maintenance.",
+      name: "Mohsen M.",
+      highlight: "Proactive in regards to pool maintenance.",
+      reviewCount: 5,
+      localGuide: false,
+    },
+    {
+      quote: "They responded the first day and had my pool cleaned immediately! Reasonably priced and friendly service.",
+      name: "Brenda W.",
+      highlight: "Reasonably priced and friendly service.",
       reviewCount: 2,
       localGuide: false,
     },
     {
-      quote: "Quick and efficient junk removal. They gave a fair price and took care of everything without any hassle.",
-      name: "Andrew Brim",
-      highlight: "Quick and efficient junk removal.",
-      reviewCount: 11,
+      quote: "Reliable, knowledgeable, and highly efficient pool maintenance. The owner is exceptionally responsive to communication and always makes sure our pool equipment is running in top shape.",
+      name: "Amy R.",
+      highlight: "Highly efficient pool maintenance.",
+      reviewCount: 8,
+      localGuide: true,
+    },
+    {
+      quote: "He was very quick to respond and answer all my questions. His rate was competitive and he was able to start the next week, transforming our pool immediately.",
+      name: "Stephanie R.",
+      highlight: "Quick to respond and competitive rates.",
+      reviewCount: 1,
       localGuide: false,
     },
+    {
+      quote: "Reliable and hardworking guys. They show up exactly when promised, do a meticulous job cleaning and balancing the chemicals, and always leave the pool looking perfect.",
+      name: "Leo P.",
+      highlight: "Reliable and hardworking.",
+      reviewCount: 4,
+      localGuide: false,
+    },
+    {
+      quote: "Good job! Consistent weekly maintenance that keeps the pool clear, plus they always check the heating and cleaning systems so everything runs perfectly. Very happy with the service.",
+      name: "Ohireime B.",
+      highlight: "Consistent weekly maintenance.",
+      reviewCount: 11,
+      localGuide: true,
+    },
+    {
+      quote: "Juan is very professional and knowledgeable about pools and equipment. He always ensures our saltwater pool is perfectly clear and ready to use.",
+      name: "Rashon M.",
+      highlight: "Professional and knowledgeable.",
+      reviewCount: 2,
+      localGuide: false,
+    },
+    {
+      quote: "Excellent service! They quickly cleared up our green pool and provided great advice on keeping it balanced. Highly recommended for anyone needing reliable pool care.",
+      name: "Ana F.",
+      highlight: "Highly recommended for reliable pool care.",
+      reviewCount: 7,
+      localGuide: false,
+    },
+    {
+      quote: "He did a great job on our pool! He managed to turn our cloudy water sparkling clear in no time. I would definitely recommend this pool service to anyone in the area! Thank you!",
+      name: "Kaye F.",
+      highlight: "Turned our cloudy water sparkling clear.",
+      reviewCount: 4,
+      localGuide: false,
+    },
+    {
+      quote: "Quick response, timely and knowledgeable! They did a fantastic job treating the algae and getting our pool ready for summer. Will definitely use for future pool needs!",
+      name: "Megan C.",
+      highlight: "Quick response, timely and knowledgeable!",
+      reviewCount: 6,
+      localGuide: true,
+    },
+    {
+      quote: "Professional and amazing work! Juan is always on time, incredibly thorough in his maintenance routine, and leaves our pool looking pristine every week.",
+      name: "Ruby D.",
+      highlight: "Professional and amazing work!",
+      reviewCount: 3,
+      localGuide: false,
+    },
+    {
+      quote: "Pool looks incredibly clean and the vacuum is moving perfectly again after they fixed the plumbing. Thanks for a great job and fast response!",
+      name: "Jenny W.",
+      highlight: "Great job and fast response!",
+      reviewCount: 5,
+      localGuide: false,
+    },
+    {
+      quote: "Very Responsive! They did a great job treating our algae problem and setting up a regular maintenance schedule. It's so nice to have a zero-stress pool.",
+      name: "Ann K.",
+      highlight: "Very Responsive!",
+      reviewCount: 10,
+      localGuide: true,
+    },
+    {
+      quote: "Awesome service! Fast, reliable, and exactly what we needed to get our pool swim-ready for the season. I highly recommend Alvarez Pool Service!",
+      name: "Stephanie G.",
+      highlight: "Awesome service! Fast, reliable.",
+      reviewCount: 2,
+      localGuide: false,
+    }
   ],
 
   faqs: [
     {
       q: 'Do you offer free estimates?',
-      a: 'Yes! We provide 100% free estimates for all junk removal, demolition, and cleanout services. No obligation and no hidden fees.',
+      a: 'Yes! We provide 100% free estimates for all pool maintenance and repair services. No obligation and no hidden fees.',
     },
     {
       q: 'What areas do you serve?',
-      a: 'We serve Harris County, Galveston County, Sugar Land, Fort Bend, Cypress, and the surrounding Greater Houston area.',
+      a: 'We serve Houston, Bellaire, Pearland, and surrounding zip codes including 77024, 77081, 77009, 77071, 77025, 77401, 77581, 77584, 77096, and 77008.',
     },
     {
       q: 'Are you insured?',
-      a: 'Absolutely. McMillian Junk Removal is fully insured for your protection and ours. Safety and quality are our top priorities on every job.',
+      a: 'Absolutely. Alvarez Pool Service is fully insured for your protection and ours. Safety and quality are our top priorities on every job.',
     },
     {
-      q: 'What kind of items do you haul away?',
-      a: 'We remove furniture, appliances, electronics, yard waste, construction debris, mattresses, hot tubs, sheds, and much more. If you are unsure, just ask — we can likely handle it!',
-    },
-    {
-      q: 'Do you handle hoarder house cleanouts?',
-      a: 'Yes. We specialize in hoarder house cleanouts and approach every job with professionalism and compassion. We will work with you to clear the space safely and efficiently.',
+      q: 'What pool services do you offer?',
+      a: 'We offer weekly and monthly pool maintenance, pool repairs (pumps, filters, plumbing), equipment installation, green pool recovery, resurfacing, and more. If you are unsure, just ask!',
     },
     {
       q: 'How quickly can you come out?',
-      a: 'We offer 24/7 availability, Monday through Sunday. In many cases we can provide same-day or next-day service. Call us anytime!',
+      a: 'We pride ourselves on fast response and quick scheduling. In most cases we can get you on the schedule within 1-2 business days. Call us and we will do our best to accommodate your timeline.',
+    },
+    {
+      q: 'What are your hours?',
+      a: 'Our regular hours are 9 AM to 6 PM, Monday through Sunday. Feel free to call or text anytime and we will get back to you as quickly as possible.',
     },
   ],
 };
@@ -225,10 +248,30 @@ const fadeInSoft = {
 const staggerSoft = {
   animate: { transition: { staggerChildren: 0.08 } },
 };
-// Add types to config... or just assume for now.
+
+// Clean pool-water wave divider
+function WaveDivider({ topColor = '#ffffff', bottomColor = '#f8fafc', flip = false }: { topColor?: string; bottomColor?: string; flip?: boolean }) {
+  return (
+    <div className={`relative w-full overflow-hidden leading-[0] ${flip ? 'rotate-180' : ''}`} style={{ backgroundColor: topColor }}>
+      <svg viewBox="0 0 1440 56" preserveAspectRatio="none" className="relative block w-full h-[40px] md:h-[56px]">
+        <path d="M0,28 C240,56 480,0 720,28 C960,56 1200,0 1440,28 L1440,56 L0,56 Z" fill={bottomColor} />
+      </svg>
+    </div>
+  );
+}
+
 // Extending config type implicitly for this file.
 
-export default function McMillianJunkRemovalPage() {
+export default function AlvarezPoolServicePage() {
+  const carouselRef = useRef<HTMLDivElement>(null);
+
+  const scrollCarousel = (direction: 'left' | 'right') => {
+    if (carouselRef.current) {
+      const scrollAmount = direction === 'left' ? -carouselRef.current.clientWidth : carouselRef.current.clientWidth;
+      carouselRef.current.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+    }
+  };
+
   const accent = config.accent.hex;
   const action = config.action.hex;
   const t = config.theme.colors;
@@ -332,119 +375,137 @@ export default function McMillianJunkRemovalPage() {
   ];
 
   const benefits = [
-    '24/7 availability — open Monday through Sunday',
-    'Free estimates — affordable options & fair pricing',
-    'Residential and commercial junk removal experts',
-    'Fully insured & hardworking crews',
+    'Fast response & quick scheduling — 9 AM to 6 PM daily',
+    'Free estimates — transparent, fair pricing',
+    '12 years of residential pool care experience',
+    'Fully insured & Thumbtack Top Pro certified',
   ];
-  const recentJobs = [
+  const recentJobs: Array<{ title: string; location: string; beforeImage: string; alt: string }> = [
     {
-      title: 'Full Garage Cleanout',
-      location: 'Harris County',
-      beforeImage: '/mcmillian/hero_background.jpeg',
-      alt: 'Garage Cleanout'
+      title: 'Filter Repair & Installation',
+      location: 'Houston 77024',
+      beforeImage: '/pool/1366 (10).jpg',
+      alt: 'Professional pool filter system repair and installation service in Houston TX'
     },
     {
-      title: 'Hoarder House Clean-Out',
-      location: 'Sugar Land',
-      beforeImage: '/mcmillian/why_us.jpeg',
-      alt: 'Hoarder House'
+      title: 'Custom Stone Coping Pool',
+      location: 'Bellaire',
+      beforeImage: '/pool/1366 (1).webp',
+      alt: 'Beautiful backyard pool with dark stone coping and lounge chairs after cleaning in Bellaire TX'
     },
     {
-      title: 'Construction Site Debris Removal',
-      location: 'Cypress',
-      beforeImage: '/mcmillian/why_background.jpeg',
-      alt: 'Construction Cleanup'
+      title: 'Backyard Pool Cleaning',
+      location: 'Pearland',
+      beforeImage: '/pool/1366 (2).webp',
+      alt: 'Crystal clear swimming pool with landscaping after weekly pool maintenance in Pearland TX'
     },
     {
-      title: 'Shed Demolition & Haul Away',
-      location: 'Fort Bend',
-      beforeImage: '/mcmillian/reviews.jpeg',
-      alt: 'Shed Demolition'
+      title: 'Geometric Pool Maintenance',
+      location: 'Houston 77009',
+      beforeImage: '/pool/1366 (3).webp',
+      alt: 'Clean geometric swimming pool with stone walls and basketball hoop in Houston TX'
+    },
+    {
+      title: 'Robotic Pool Vacuuming',
+      location: 'Houston 77025',
+      beforeImage: '/pool/1366 (4).webp',
+      alt: 'Robotic pool cleaner vacuuming a residential swimming pool in Houston TX'
+    },
+    {
+      title: 'Curved Pool Balancing',
+      location: 'Memorial',
+      beforeImage: '/pool/1366 (5).webp',
+      alt: 'Perfectly chemically balanced curved swimming pool in Memorial TX'
+    },
+    {
+      title: 'Filter Cartridge Replacement',
+      location: 'The Heights',
+      beforeImage: '/pool/1366 (6).webp',
+      alt: 'Pool filter cartridge replacement and maintenance in The Heights Houston'
+    },
+    {
+      title: 'Filter Grid Deep Cleaning',
+      location: 'Meyerland',
+      beforeImage: '/pool/1366 (7).webp',
+      alt: 'DE Pool filter grids removed for deep cleaning and service in Meyerland TX'
+    },
+    {
+      title: 'D.E. Filter Reassembly',
+      location: 'Houston 77081',
+      beforeImage: '/pool/1366 (8).webp',
+      alt: 'Reassembling a cleaned and serviced DE pool filter system in Houston TX'
+    },
+    {
+      title: 'Pool Pump Motor Repair',
+      location: 'Houston 77071',
+      beforeImage: '/pool/1366 (9).webp',
+      alt: 'Residential pool pump motor and plumbing repair service in Houston TX'
+    },
+    {
+      title: 'Sparkling Swim-Ready Pool',
+      location: 'Houston 77401',
+      beforeImage: '/pool/1366.webp',
+      alt: 'Sparkling clean residential swimming pool with a rubber duck ready for summer in Houston TX'
     }
   ];
 
-  const allServices = [
+  const mainServices = [
     {
-      name: 'Junk Removal',
-      image: '/mcmillian/hero_background.jpeg',
-      desc: 'Fast, affordable junk removal for homes and businesses. We haul away furniture, appliances, yard waste, and more so you don\'t have to.',
-      bestFor: 'Old furniture, mattresses, appliances, yard debris, garage cleanouts, and estate cleanups.',
-      bullets: [
-        'Same-day and next-day pickup available',
-        'We do all the heavy lifting for you',
-        'Eco-friendly disposal and donation when possible',
+      name: 'Pool Maintenance',
+      tagline: 'Keep Your Pool Crystal Clear',
+      image: '/pool/pool_before_after_main.png',
+      desc: 'Regular, professional pool care that keeps your water sparkling and your equipment running smoothly. We handle everything so you can just enjoy your pool.',
+      subServices: [
+        { title: 'Weekly Cleaning', detail: 'Skimming, vacuuming, brushing walls and tile line' },
+        { title: 'Chemical Balancing', detail: 'pH, chlorine, alkalinity, and stabilizer testing & adjustment' },
+        { title: 'Filter Cleaning', detail: 'Cartridge cleaning, DE filter maintenance, sand filter service' },
+        { title: 'Equipment Checks', detail: 'Pump, motor, heater, and salt system inspection on every visit' },
+        { title: 'Monthly Maintenance Plans', detail: 'Affordable scheduled service to keep your pool swim-ready year-round' },
       ],
-      turnaround: 'Most jobs: same day',
-      alt: 'Professional junk removal service in Houston TX',
+      alt: 'Professional pool maintenance service in Houston TX',
     },
     {
-      name: 'Demolition',
-      image: '/mcmillian/reviews_background.png',
-      desc: 'Professional demolition services for sheds, decks, fences, interior walls, and more. We tear it down and haul it away — all in one visit.',
-      bestFor: 'Sheds, decks, fencing, drywall, flooring removal, and small structure tear-downs.',
-      bullets: [
-        'Complete tear-down and debris removal',
-        'Safe, professional demolition crews',
-        'Residential and commercial projects',
+      name: 'Pool Repair',
+      tagline: 'Fast Fixes. Done Right.',
+      image: '/pool/1366 (10).jpg',
+      desc: 'From leaking pipes to burned-out motors, we diagnose and fix pool problems fast. 12 years of experience means we get it right the first time — with honest pricing.',
+      subServices: [
+        { title: 'Pump & Motor Repair', detail: 'Variable-speed pump issues, motor replacement, priming problems' },
+        { title: 'Filter Repair & Replacement', detail: 'Cartridge, DE, and sand filter diagnostics and replacement' },
+        { title: 'Plumbing & Leak Repair', detail: 'Underground leaks, pipe repair, valve replacement' },
+        { title: 'Equipment Installation', detail: 'New pumps, heaters, salt chlorine generators, and automation' },
+        { title: 'Green Pool Recovery', detail: 'Algae treatment, chemical restoration, and deep clean — swim-ready in 2-5 days' },
       ],
-      turnaround: 'Most projects: 1-2 days',
-      alt: 'Demolition and debris removal service',
-    },
-    {
-      name: 'Hoarder House Clean-Out',
-      image: '/mcmillian/why_us.png',
-      desc: 'Compassionate and thorough hoarder house cleanout services. We work with you to clear the space safely, efficiently, and discreetly.',
-      bestFor: 'Severe clutter, estate cleanouts, abandoned properties, and heavy-duty residential cleanups.',
-      bullets: [
-        'Handled with compassion and discretion',
-        'Full property cleanout from top to bottom',
-        'Sorting, hauling, and deep cleaning available',
-      ],
-      turnaround: 'Varies by scope: 1-3 days',
-      alt: 'Hoarder house cleanout service',
-    },
-    {
-      name: 'Appliance Removal',
-      image: '/mcmillian/done_right.png',
-      desc: 'We remove and haul away old appliances � refrigerators, washers, dryers, ovens, water heaters, and more. Fast, easy, and affordable.',
-      bestFor: 'Old refrigerators, washers, dryers, dishwashers, AC units, and water heaters.',
-      bullets: [
-        'Safe disconnection and removal',
-        'Responsible recycling and disposal',
-        'No item too heavy or too bulky',
-      ],
-      turnaround: 'Same-day removal available',
-      alt: 'Appliance removal and disposal service',
+      alt: 'Pool repair service in Houston TX',
     },
   ];
 
   const steps = [
-    { title: 'Quick Call or Text', body: 'Tell us what you need hauled away. Send photos if you can � we\'ll give you a fast, free estimate.' },
-    { title: 'On-Site Estimate', body: 'We come to you, assess the job, and give you an honest, upfront price. No hidden fees, no surprises.' },
-    { title: 'We Haul It All Away', body: 'Our crew loads everything up, sweeps the area clean, and hauls it all away. You don\'t lift a finger.' },
+    { title: 'Quick Call or Text', body: 'Tell us about your pool. Send photos if you can — we\'ll give you a fast, free estimate and get you on the schedule.' },
+    { title: 'Fast Scheduling', body: 'We respond quickly and schedule your service within 1-2 business days. No waiting weeks, no runaround.' },
+    { title: 'Expert Pool Care', body: 'Our experienced team handles the work professionally and efficiently. Your pool stays clean, clear, and swim-ready.' },
   ];
 
   const serviceAreaCities = [
-    'Harris County',
-    'Galveston County',
-    'Sugar Land',
-    'Fort Bend',
-    'Cypress',
     'Houston',
+    'Bellaire',
+    'Pearland',
+    'Memorial',
+    'The Heights',
+    'Meyerland',
   ];
-  const businessPhoneE164 = '+18327216206';
+  const businessPhoneE164 = '+18324898941';
   const serviceSchema = {
     '@context': 'https://schema.org',
     '@type': 'Service',
-    name: 'Affordable Junk Removal & Demolition Services Houston TX',
-    serviceType: 'Junk removal, demolition, hoarder house cleanout, appliance removal, construction site cleanup, estate cleanout, furniture removal, yard waste removal',
-    description: 'McMillian Junk Removal provides affordable junk removal, demolition, and cleanout services for residential and commercial clients in Houston TX and surrounding areas. Same-day service available. Free estimates.',
+    name: 'Pool Maintenance & Repair Services Houston TX',
+    serviceType: 'Pool maintenance, pool repair, equipment installation, green pool recovery, pool resurfacing, filter and pump service',
+    description: 'Alvarez Pool Service provides professional pool maintenance, repair, and equipment services for residential clients in Houston TX and surrounding areas. Fast response. Free estimates.',
     provider: {
       '@type': 'LocalBusiness',
       name: config.businessName,
       telephone: businessPhoneE164,
-      url: 'https://mcmillianjunkremoval.com',
+      url: 'https://alvarezpoolservice.com',
     },
     areaServed: serviceAreaCities.map((city) => ({ '@type': 'City', name: city })),
     availableChannel: {
@@ -460,7 +521,7 @@ export default function McMillianJunkRemovalPage() {
       '@type': 'Offer',
       price: '0',
       priceCurrency: 'USD',
-      description: 'Free junk removal estimate',
+      description: 'Free pool service estimate',
     },
   };
   const breadcrumbSchema = {
@@ -471,9 +532,22 @@ export default function McMillianJunkRemovalPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://mcmillianjunkremoval.com/',
+        item: 'https://alvarezpoolservice.com/',
       },
     ],
+  };
+  const gallerySchema = {
+    '@context': 'https://schema.org',
+    '@type': 'ImageGallery',
+    name: 'Alvarez Pool Service Project Gallery',
+    description: 'Recent pool maintenance and repair projects in Houston, Bellaire, and Pearland, TX.',
+    image: recentJobs.map((job) => ({
+      '@type': 'ImageObject',
+      contentUrl: `https://alvarezpoolservice.com${job.beforeImage}`,
+      name: `${job.title} | Alvarez Pool Service`,
+      description: `${job.title} project in ${job.location}.`,
+      caption: job.alt,
+    })),
   };
 
   const reviewCardBg = isDark ? t.cardBg : 'rgba(255,255,255,0.95)';
@@ -482,7 +556,7 @@ export default function McMillianJunkRemovalPage() {
   const promiseDivider = isDark ? t.borderLight : t.border;
 
   return (
-    <div id="top" className="mcmillian-site relative" style={{ backgroundColor: t.pageBg, color: t.textPrimary }}>
+    <div id="top" className="alvarez-site relative" style={{ backgroundColor: t.pageBg, color: t.textPrimary }}>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
@@ -491,22 +565,26 @@ export default function McMillianJunkRemovalPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(gallerySchema) }}
+      />
       {/* ═══════════════════════════════════════════════════════════════════════
           HEADER - Sticky Announcement Bar + Nav
       ═══════════════════════════════════════════════════════════════════════ */}
       <header className="fixed top-0 w-full z-50 flex flex-col font-sans transition-all duration-300">
 
         {/* Scrolling Announcement Bar */}
-        <div className="relative overflow-hidden py-2" style={{ background: 'linear-gradient(90deg, #111111 0%, #dc2626 50%, #111111 100%)' }}>
+        <div className="relative overflow-hidden py-2" style={{ background: 'linear-gradient(90deg, #0c1829 0%, #0369a1 50%, #0c1829 100%)' }}>
           <div className="flex animate-marquee whitespace-nowrap">
             {/* Content Container 1 */}
             <div className="flex items-center gap-12 px-8">
               {[...Array(2)].flatMap(() => [
-                `AFFORDABLE JUNK REMOVAL & DEMOLITION`,
-                `FREE ESTIMATES ON ALL JOBS`,
-                `CALL NOW: (832) 721-6206`,
-                `FAIR PRICING — NO HIDDEN FEES`,
-                `24/7 SERVICE — MONDAY THROUGH SUNDAY`
+                `PROFESSIONAL POOL MAINTENANCE & REPAIR`,
+                `FREE ESTIMATES ON ALL SERVICES`,
+                `CALL NOW: (832) 489-8941`,
+                `FAST RESPONSE — QUICK SCHEDULING`,
+                `12 YEARS IN BUSINESS — THUMBTACK TOP PRO`
               ]).map((text, i) => (
                 <div key={i} className="flex items-center gap-3 text-[12px] font-bold uppercase tracking-wider text-white/95">
                   <span className="w-1 h-1 rounded-full bg-white/60" />
@@ -517,11 +595,11 @@ export default function McMillianJunkRemovalPage() {
             {/* Content Container 2 (Duplicate for loop) */}
             <div className="flex items-center gap-12 px-8">
               {[...Array(2)].flatMap(() => [
-                `AFFORDABLE JUNK REMOVAL & DEMOLITION`,
-                `FREE ESTIMATES ON ALL JOBS`,
-                `CALL NOW: (832) 721-6206`,
-                `FAIR PRICING — NO HIDDEN FEES`,
-                `24/7 SERVICE — MONDAY THROUGH SUNDAY`
+                `PROFESSIONAL POOL MAINTENANCE & REPAIR`,
+                `FREE ESTIMATES ON ALL SERVICES`,
+                `CALL NOW: (832) 489-8941`,
+                `FAST RESPONSE — QUICK SCHEDULING`,
+                `12 YEARS IN BUSINESS — THUMBTACK TOP PRO`
               ]).map((text, i) => (
                 <div key={`dup-${i}`} className="flex items-center gap-3 text-[12px] font-bold uppercase tracking-wider text-white/95">
                   <span className="w-1 h-1 rounded-full bg-white/60" />
@@ -544,20 +622,20 @@ export default function McMillianJunkRemovalPage() {
           <div className={`${shellClass} flex items-center justify-between py-2`}>
             <a href="#top" className="flex items-center gap-2 md:gap-3">
               <NextImage
-                src="/mcmillian/mcmill-logo.png"
-                alt="McMillian Junk Removal Logo"
-                width={734}
-                height={1068}
+                src="/pool/alvarez_pool_logo.svg"
+                alt="Alvarez Pool Service Logo"
+                width={1255}
+                height={955}
                 priority
                 unoptimized
                 className="h-16 w-auto object-contain"
               />
               <div>
                 <div className="brand-display text-lg font-black uppercase tracking-tight leading-none">
-                  <span style={{ color: scrolled ? accent : 'white' }}>McMILLIAN</span>
-                  <span className="ml-1.5" style={{ color: scrolled ? action : 'white' }}>JUNK REMOVAL</span>
+                  <span style={{ color: scrolled ? accent : 'white' }}>ALVAREZ</span>
+                  <span className="ml-1.5" style={{ color: scrolled ? action : 'white' }}>POOL SERVICE</span>
                 </div>
-                <div className="text-[10px] font-bold uppercase tracking-widest mt-0.5" style={{ color: scrolled ? t.textMuted : 'rgba(255,255,255,0.7)' }}>24/7 Service — Residential & Commercial</div>
+                <div className="text-[10px] font-bold uppercase tracking-widest mt-0.5" style={{ color: scrolled ? t.textMuted : 'rgba(255,255,255,0.7)' }}>Pool Maintenance &amp; Repair</div>
               </div>
             </a>
 
@@ -597,8 +675,8 @@ export default function McMillianJunkRemovalPage() {
         {/* Changed background to something more fence/construction related or generic structure */}
         <div className="absolute inset-0" aria-hidden="true">
           <NextImage
-            src="/mcmillian/hero_background.jpeg"
-            alt=""
+            src="/pool/home_hero.jpg"
+            alt="Pool maintenance and repair service in Houston TX by Alvarez Pool Service"
             fill
             priority
             sizes="100vw"
@@ -620,22 +698,22 @@ export default function McMillianJunkRemovalPage() {
               {/* Headline */}
               <div className="space-y-5">
                 <h1 className="text-3xl font-black leading-[1.1] tracking-tight text-white md:text-4xl lg:text-6xl uppercase">
-                  Houston&apos;s Affordable Junk Removal
+                  Houston&apos;s Trusted Pool Service
                 </h1>
                 <p className="text-lg font-bold uppercase tracking-widest" style={{ color: action }}>
-                  Fair Pricing. Fast Service. We Haul It All.
+                  Fast Response. Expert Care. Crystal Clear Pools.
                 </p>
                 <p className="text-base leading-relaxed text-neutral-300 max-w-lg">
-                  <span className="font-semibold text-white">{config.businessName}</span> provides affordable junk removal, demolition, and cleanout services for residential and commercial clients across Houston.
+                  <span className="font-semibold text-white">{config.businessName}</span> provides professional pool maintenance, repair, and equipment services for residential clients across Houston.
                 </p>
                 <p className="font-bold text-white uppercase tracking-wide text-sm">
-                  Free estimates. We do the heavy lifting. Open 24/7.
+                  Free estimates. Fast response. 9 AM – 6 PM daily.
                 </p>
               </div>
 
               {/* Trust Stats */}
               <div className="flex flex-wrap gap-10 pt-2">
-                <div><div className="text-3xl font-black text-white tracking-wide">24/7</div><div className="text-[11px] font-bold uppercase tracking-widest font-mono text-neutral-400">Always Available</div></div>
+                <div><div className="text-3xl font-black text-white tracking-wide">12+</div><div className="text-[11px] font-bold uppercase tracking-widest font-mono text-neutral-400">Years in Business</div></div>
                 <div><div className="text-3xl font-black tracking-wide" style={{ color: action }}>{ratingText}</div><div className="text-[11px] font-bold uppercase tracking-widest font-mono text-neutral-400">Star Rating</div></div>
                 <div><div className="text-3xl font-black text-white tracking-wide">{reviewCount}+</div><div className="text-[11px] font-bold uppercase tracking-widest font-mono text-neutral-400">Happy Clients</div></div>
               </div>
@@ -710,7 +788,7 @@ export default function McMillianJunkRemovalPage() {
                   </div>
                 </div>
                 <div><label className="block text-xs font-semibold text-neutral-700 mb-1">Service Needed *</label><select required name="service" className="w-full rounded-sm border border-neutral-200 px-4 py-3 text-sm bg-white text-neutral-900"><option value="">Select a service...</option>{[config.primaryService, ...services].map(s => <option key={s} value={s}>{s}</option>)}</select></div>
-                <div><label className="block text-xs font-semibold text-neutral-700 mb-1">Project Details</label><textarea name="message" rows={3} placeholder="Describe what you need removed (e.g. old furniture, appliances, construction debris...)" className="w-full rounded-sm border border-neutral-200 bg-white px-4 py-3 text-sm text-neutral-900 resize-none" /></div>
+                <div><label className="block text-xs font-semibold text-neutral-700 mb-1">Project Details</label><textarea name="message" rows={3} placeholder="Tell us about your pool (e.g. needs weekly cleaning, pump is broken, pool turned green...)" className="w-full rounded-sm border border-neutral-200 bg-white px-4 py-3 text-sm text-neutral-900 resize-none" /></div>
                 <button type="submit" disabled={formStatus === 'sending'} className="w-full rounded-sm py-4 text-base font-bold text-white shadow-[2px_2px_0_rgba(0,0,0,0.1)] disabled:opacity-70 transition-all hover:scale-[1.02] hover:shadow-orange-500/20" style={{ backgroundColor: action }}>
                   {formStatus === 'sending' ? 'Sending...' : 'Request Free Estimate'}
                 </button>
@@ -730,6 +808,10 @@ export default function McMillianJunkRemovalPage() {
                 <div className="flex">{[1, 2, 3, 4, 5].map(n => <Star key={n} className="h-3.5 w-3.5 fill-yellow-400 text-yellow-400" />)}</div>
                 <span className="text-sm font-bold text-neutral-900">{ratingText}</span><span className="text-neutral-300">|</span><span className="text-sm font-medium text-neutral-500">{reviewCount}+ Google Reviews</span>
               </div>
+              <p className="mt-3 text-center text-[10px] text-neutral-400 leading-relaxed">
+                By submitting this form, you consent to being contacted by Alvarez Pool Service
+                via phone, email, or text regarding your inquiry. We respect your privacy and will never share your information.
+              </p>
             </motion.div>
           </div>
         </div>
@@ -755,73 +837,72 @@ export default function McMillianJunkRemovalPage() {
           ORIGINAL SECTIONS BELOW (Stats, Why Us, Services, etc.)
       ═══════════════════════════════════════════════════════════════════════ */}
 
-      {/* Quick Info / At a Glance — compact SEO-rich info strip */}
-      <section className="py-12 border-t border-b" style={{ backgroundColor: t.surfaceBg, borderColor: t.border }}>
+      {/* Official Certification Badges */}
+      <section className="py-16 border-b" style={{ backgroundColor: '#f8fafc', borderColor: t.border }}>
+        <div className={`${shellClass} flex flex-wrap items-start justify-center gap-10 md:gap-14 lg:gap-20`}>
+          {[
+            {
+              icon: <Award className="h-9 w-9" />,
+              title: 'Top Pro 2025',
+              sub: 'Thumbtack Certified',
+              color: '#0369a1',
+            },
+            {
+              icon: <ShieldCheck className="h-9 w-9" />,
+              title: '12+ Years',
+              sub: 'Proven Experience',
+              color: '#0369a1',
+            },
+            {
+              icon: <Star className="h-9 w-9" />,
+              title: `${ratingText} ★ Rating`,
+              sub: `${reviewCount}+ Google Reviews`,
+              color: '#d97706',
+            },
+            {
+              icon: <ShieldCheck className="h-9 w-9" />,
+              title: 'Licensed',
+              sub: 'Insured & Bonded',
+              color: '#059669',
+            },
+            {
+              icon: <ClipboardList className="h-9 w-9" />,
+              title: 'Free Estimates',
+              sub: 'No Obligation',
+              color: '#0369a1',
+            },
+          ].map((badge, i) => (
+            <div key={i} className="flex flex-col items-center text-center group w-28">
+              {/* Badge Circle */}
+              <div
+                className="relative flex items-center justify-center w-20 h-20 mb-3 rounded-full border-[2.5px] transition-transform duration-300 group-hover:scale-110 shadow-sm"
+                style={{ borderColor: badge.color, backgroundColor: `${badge.color}0a`, color: badge.color }}
+              >
+                {badge.icon}
+                {/* Verified checkmark */}
+                <div className="absolute -bottom-1 -right-1 h-5 w-5 rounded-full bg-white flex items-center justify-center shadow" style={{ border: `2.5px solid ${badge.color}` }}>
+                  <Check className="h-3 w-3" style={{ color: badge.color }} />
+                </div>
+              </div>
+              <span className="text-sm font-black uppercase tracking-wide leading-tight" style={{ color: '#0f172a' }}>{badge.title}</span>
+              <span className="text-[10px] font-semibold uppercase tracking-wider text-neutral-400 mt-0.5">{badge.sub}</span>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Info Section */}
+      <section className="py-12" style={{ backgroundColor: t.surfaceBg }}>
         <div className={shellClass}>
-          {/* Premium Quick Stats */}
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-8 md:gap-12 mb-14">
-            {[
-              { label: 'Always Available', value: '24/7', sub: 'Call us anytime', icon: <Clock className="h-6 w-6" style={{ color: accent }} /> },
-              { label: 'Free Estimates', value: '$0', sub: 'No hidden fees', icon: <ClipboardList className="h-6 w-6" style={{ color: accent }} /> },
-              { label: 'Top Rated', value: ratingText, sub: `${reviewCount}+ 5-star reviews`, icon: <Star className="h-6 w-6" style={{ color: accent }} fill={accent} /> },
-              { label: 'Fair Pricing', value: '100%', sub: 'Guaranteed satisfaction', icon: <Award className="h-6 w-6" style={{ color: accent }} /> },
-            ].map((stat, i) => (
-              <div key={i} className="flex flex-col items-center md:items-start text-center md:text-left">
-                <div className="flex items-center justify-center h-12 w-12 rounded-full mb-4" style={{ backgroundColor: `${action}15` }}>
-                  {stat.icon}
-                </div>
-                <div className="text-3xl font-black tracking-tight leading-none mb-1.5" style={{ color: t.textPrimary }}>
-                  {stat.value}
-                </div>
-                <div className="text-xs font-black uppercase tracking-widest mb-1.5" style={{ color: t.textPrimary }}>
-                  {stat.label}
-                </div>
-                <div className="text-sm font-medium" style={{ color: t.textSecondary }}>
-                  {stat.sub}
-                </div>
-              </div>
-            ))}
-          </div>
-
-          {/* High-End Accepted Payments Trust Badge */}
-          <div className="mb-12 w-full px-6 py-5 rounded-sm border border-neutral-200 bg-white shadow-sm flex flex-col md:flex-row items-center justify-between gap-6" style={{ borderTop: `4px solid ${action}` }}>
-            <div className="flex items-center gap-3">
-              <ShieldCheck className="h-6 w-6 text-emerald-600" />
-              <div>
-                <div className="text-sm font-black uppercase tracking-widest text-neutral-900 leading-none mb-1">
-                  100% Secure Payments
-                </div>
-                <div className="text-[10px] font-bold text-neutral-500 uppercase tracking-widest">
-                  Flexible options accepted
-                </div>
-              </div>
-            </div>
-
-            <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-3">
-              {[
-                { name: 'Credit Card', icon: <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="h-5 w-5"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect><line x1="1" y1="10" x2="23" y2="10"></line></svg> },
-                { name: 'Zelle', icon: <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="h-5 w-5"><path d="M17 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2z"></path><line x1="12" y1="7" x2="12" y2="17"></line><polyline points="9 10 12 7 15 10"></polyline></svg> },
-                { name: 'Cash App', icon: <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="h-5 w-5"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg> },
-                { name: 'Venmo', icon: <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="h-5 w-5"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg> },
-                { name: 'Cash', icon: <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="h-5 w-5"><rect x="2" y="6" width="20" height="12" rx="2"></rect><circle cx="12" cy="12" r="2"></circle><path d="M6 12h.01M18 12h.01"></path></svg> }
-              ].map(method => (
-                <div key={method.name} className="flex items-center gap-2 font-bold text-[13px] text-neutral-800 uppercase tracking-widest">
-                  <span className="text-neutral-400">{method.icon}</span>
-                  {method.name}
-                </div>
-              ))}
-            </div>
-          </div>
-
           {/* New Info Row - Clean Typography & Bullet Points */}
           <div className="flex flex-col lg:flex-row gap-12 lg:gap-16 items-center lg:items-start w-full">
             {/* Left — SEO-rich description and lists */}
             <div className="flex-1 w-full">
               <h2 className="text-2xl md:text-3xl font-black tracking-tight uppercase mb-5" style={{ color: t.textPrimary }}>
-                Houston's Trusted Junk Removal
+                Houston&apos;s Trusted Pool Service
               </h2>
               <p className="text-base leading-relaxed mb-10 max-w-2xl" style={{ color: t.textSecondary }}>
-                McMillian Junk Removal is your local, top-rated team for affordable junk removal, demolition, and comprehensive cleanouts. From single appliance pickups to full property hoarder cleanouts, our professional crews handle the heavy lifting safely and responsibly with clear, transparent pricing and no hidden fees.
+                Alvarez Pool Service is your trusted, local expert for professional pool maintenance, repair, and equipment services in Houston and surrounding areas. From weekly cleanings to pump replacements and green pool recoveries, we keep your pool crystal clear, safe, and swim-ready with fast response and transparent pricing.
               </p>
 
               <div className="grid md:grid-cols-2 gap-8 md:gap-12">
@@ -831,7 +912,7 @@ export default function McMillianJunkRemovalPage() {
                     <Hammer className="h-4 w-4" style={{ color: accent }} /> Core Services
                   </h3>
                   <ul className="space-y-3.5">
-                    {['Junk Removal', ...services].map(svc => (
+                    {['Pool Maintenance', 'Pool Repair'].map(svc => (
                       <li key={svc} className="flex items-center gap-3 text-sm font-bold text-neutral-700">
                         <ArrowRight className="h-3.5 w-3.5 shrink-0" style={{ color: action }} />
                         {svc}
@@ -874,106 +955,81 @@ export default function McMillianJunkRemovalPage() {
                     {config.phone}
                   </a>
                 </div>
-                <div className="bg-neutral-50 border-t px-6 py-4 flex items-center justify-center gap-2" style={{ borderColor: t.border }}>
-                  <Star className="h-4 w-4 fill-amber-400 text-amber-400" />
-                  <span className="text-xs font-bold text-neutral-700 uppercase tracking-wider">{ratingText} Average on Google</span>
-                </div>
               </div>
             </div>
           </div>
 
           {/* SEO keyword footer */}
           <p className="mt-6 text-[9px] leading-relaxed font-mono uppercase tracking-wider" style={{ color: t.textMuted, opacity: 0.5 }}>
-            Junk Removal Houston TX • Affordable Junk Hauling Near Me • Demolition Services Houston • Hoarder House Cleanout Houston TX • Appliance Removal Houston • Construction Debris Removal • Junk Removal Harris County • Junk Removal Sugar Land TX • Junk Removal Cypress TX • Junk Removal Fort Bend County • Same Day Junk Removal • Estate Cleanout Houston • Furniture Removal Houston • Garage Cleanout Houston TX
+            Pool Maintenance Houston TX • Pool Repair Near Me • Pool Pump Repair Houston • Green Pool Recovery Houston TX • Pool Equipment Installation Houston • Pool Cleaning Service Houston • Pool Service Bellaire TX • Pool Service Pearland TX • Pool Maintenance Memorial Houston • Pool Service The Heights Houston • Pool Resurfacing Houston • Monthly Pool Maintenance • Swimming Pool Repair Near Me • Pool Filter Service Houston TX
           </p>
         </div>
       </section>
+
+      {/* Wave: Info → Services */}
+      <WaveDivider topColor={t.surfaceBg} bottomColor="#fafafa" />
+
       {/* Services */}
       <section id="services" className="relative pt-20 pb-28 scroll-mt-20 overflow-hidden" style={{ backgroundColor: '#fafafa' }}>
-        {/* Faint Wrench/Pipe Decorative Background */}
-        <div className="absolute top-0 right-0 w-[600px] h-[600px] opacity-[0.03] pointer-events-none translate-x-1/3 -translate-y-1/4" aria-hidden="true">
-          <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" strokeWidth="2" style={{ color: '#dc2626' }}>
-            <circle cx="50" cy="50" r="45" />
-            <circle cx="50" cy="50" r="30" />
-            <circle cx="50" cy="50" r="15" />
-            <line x1="5" y1="50" x2="95" y2="50" />
-            <line x1="50" y1="5" x2="50" y2="95" />
-          </svg>
-        </div>
-
-        {/* Floating Pipe Shapes */}
-        <div className="absolute top-20 left-10 w-16 h-16 opacity-[0.04] rotate-45 pointer-events-none" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" style={{ color: accent }}><path d="M6 12h12M12 6v12M3 12a9 9 0 0 1 18 0" /></svg>
-        </div>
-        <div className="absolute bottom-40 right-20 w-24 h-24 opacity-[0.03] -rotate-12 pointer-events-none" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" style={{ color: '#dc2626' }}><rect x="2" y="6" width="20" height="4" rx="1" /><rect x="6" y="10" width="4" height="8" rx="1" /><rect x="14" y="10" width="4" height="8" rx="1" /></svg>
-        </div>
-
         <div className={`${shellClass} relative z-10`}>
           <div className="text-center mb-10">
             <p className="text-[11px] font-bold uppercase tracking-[0.2em] font-mono mb-4" style={{ color: accent }}>Our Expertise</p>
-            <h2 className="text-3xl font-black md:text-4xl lg:text-5xl tracking-tight" style={{ color: t.textPrimary }}>Professional Junk Removal Services</h2>
+            <h2 className="text-3xl font-black md:text-4xl lg:text-5xl tracking-tight" style={{ color: t.textPrimary }}>Professional Pool Services</h2>
             <p className="mt-4 text-base md:text-lg max-w-3xl mx-auto" style={{ color: t.textSecondary }}>
-              Trusted experts serving {config.city} and surrounding areas. Same-day service available. Free estimates on every job.
+              Trusted pool care experts serving {config.city}, Bellaire, Pearland and surrounding areas. Fast response. Free estimates on every job.
             </p>
           </div>
 
-          <motion.div variants={staggerSoft} initial="initial" whileInView="animate" viewport={{ once: true, amount: 0.15 }} className="grid gap-8 lg:grid-cols-2">
-            {allServices.map((service) => (
-              <motion.article key={service.name} variants={fadeInUp} className="group flex flex-col overflow-hidden rounded-sm bg-white shadow-none hover:shadow-[2px_2px_0_rgba(0,0,0,0.1)] transition-all duration-300 hover:-translate-y-1" style={{ borderTop: `4px solid ${accent}` }}>
-                <div className="aspect-[16/10] w-full relative overflow-hidden flex items-center justify-center" style={{ background: 'linear-gradient(135deg, #111111 0%, #1a1a1a 100%)' }}>
-                  {service.image === '?' ? (
-                    <div className="text-[120px] font-black text-neutral-800/80 drop-shadow-sm select-none transition-transform duration-500 group-hover:scale-110">?</div>
-                  ) : (
-                    <NextImage
-                      src={service.image}
-                      alt={service.alt}
-                      fill
-                      sizes="(max-width: 1024px) 100vw, 50vw"
-                      className="object-cover transition-transform duration-500 group-hover:scale-105"
-                    />
-                  )}
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent pointer-events-none" />
-                  <div className="absolute bottom-4 left-4 right-4 flex items-end justify-between gap-3">
-                    <h3 className="text-xl md:text-2xl font-black leading-tight text-white drop-shadow-none">{service.name}</h3>
-                    <span className="shrink-0 rounded-full px-3 py-1 text-[11px] font-bold uppercase tracking-wide text-white bg-black/45 border border-white/25">
-                      {service.turnaround}
-                    </span>
+          <motion.div variants={staggerSoft} initial="initial" whileInView="animate" viewport={{ once: true, amount: 0.15 }} className="grid gap-10 lg:grid-cols-2">
+            {mainServices.map((service) => (
+              <motion.article key={service.name} variants={fadeInUp} className="group flex flex-col overflow-hidden rounded-sm bg-white shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1" style={{ borderTop: `4px solid ${accent}` }}>
+                <div className="aspect-[16/9] w-full relative overflow-hidden">
+                  <NextImage
+                    src={service.image}
+                    alt={service.alt}
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 50vw"
+                    className="object-cover transition-transform duration-500 group-hover:scale-105"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent" />
+                  <div className="absolute bottom-5 left-6 right-6">
+                    <p className="text-[11px] font-bold uppercase tracking-[0.2em] mb-1" style={{ color: action }}>{service.tagline}</p>
+                    <h3 className="text-2xl md:text-3xl font-black text-white leading-tight">{service.name}</h3>
                   </div>
                 </div>
-                <div className="p-6 md:p-7 flex flex-col gap-4 flex-1">
+                <div className="p-6 md:p-8 flex flex-col gap-5 flex-1">
                   <p className="text-base leading-relaxed" style={{ color: t.textSecondary }}>{service.desc}</p>
-                  <p className="text-sm leading-relaxed" style={{ color: t.textMuted }}>
-                    <span className="font-bold" style={{ color: t.textPrimary }}>Best for:</span> {service.bestFor}
-                  </p>
-                  <ul className="space-y-2">
-                    {service.bullets.map((bullet) => (
-                      <li key={bullet} className="flex items-start gap-2 text-sm" style={{ color: t.textSecondary }}>
+                  <div className="space-y-3">
+                    {service.subServices.map((sub) => (
+                      <div key={sub.title} className="flex items-start gap-3 p-3 rounded-sm transition-colors hover:bg-sky-50/50" style={{ borderLeft: `3px solid ${accent}` }}>
                         <Check className="h-4 w-4 mt-0.5 shrink-0" style={{ color: accent }} />
-                        <span>{bullet}</span>
-                      </li>
+                        <div>
+                          <p className="text-sm font-bold" style={{ color: t.textPrimary }}>{sub.title}</p>
+                          <p className="text-xs mt-0.5" style={{ color: t.textMuted }}>{sub.detail}</p>
+                        </div>
+                      </div>
                     ))}
-                  </ul>
-                  <div className="mt-auto pt-3 border-t" style={{ borderColor: t.border }}>
-                    <p className="text-xs font-semibold uppercase tracking-wide" style={{ color: t.textMuted }}>
-                      Professional on-site assessment included
-                    </p>
+                  </div>
+                  <div className="mt-auto pt-4 border-t flex items-center justify-between" style={{ borderColor: t.border }}>
+                    <p className="text-xs font-bold uppercase tracking-wider" style={{ color: t.textMuted }}>Free on-site assessment</p>
+                    <button type="button" onClick={scrollToQuote} className="text-xs font-black uppercase tracking-wide px-4 py-2 rounded-sm transition-all hover:scale-105" style={{ backgroundColor: accent, color: 'white' }}>
+                      Get Estimate
+                    </button>
                   </div>
                 </div>
               </motion.article>
             ))}
           </motion.div>
 
-          {/* Need Help Choosing - Accent Section */}
-          <div className="mt-10 rounded-sm p-8 md:p-10 relative overflow-hidden" style={{ backgroundColor: '#111111' }}>
-            {/* Construction stripe accents */}
+          {/* Not Sure? Just Call! */}
+          <div className="mt-10 rounded-sm p-8 md:p-10 relative overflow-hidden" style={{ backgroundColor: '#0c1829' }}>
             <div className="absolute top-0 left-0 right-0 h-1" style={{ backgroundColor: action }} />
             <div className="absolute bottom-0 left-0 right-0 h-1" style={{ backgroundColor: action }} />
 
             <div className="relative z-10 flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
               <div>
-                <p className="text-sm font-black uppercase tracking-widest mb-2" style={{ color: accent }}>Not Sure What Service You Need?</p>
-                <p className="text-lg font-medium text-white max-w-xl leading-relaxed">Tell us what you need gone and we will recommend the fastest, most affordable approach.</p>
+                <p className="text-sm font-black uppercase tracking-widest mb-2" style={{ color: accent }}>Not Sure What You Need?</p>
+                <p className="text-lg font-medium text-white max-w-xl leading-relaxed">Just give us a call! Describe your pool problem and we&apos;ll recommend the right service at a fair price.</p>
               </div>
               <div className="flex flex-col gap-3 sm:flex-row sm:items-center shrink-0">
                 <button type="button" className="px-8 py-4 rounded-sm text-sm font-black uppercase tracking-wide flex items-center justify-center gap-2 transition-all hover:scale-105" style={{ backgroundColor: accent, color: 'white' }} onClick={scrollToQuote}>
@@ -993,10 +1049,13 @@ export default function McMillianJunkRemovalPage() {
         </div>
       </section>
 
+      {/* Wave: Services → Why Us */}
+      <WaveDivider topColor="#fafafa" bottomColor="#0f172a" />
+
       <section id="why-us" className="relative scroll-mt-20 py-28 overflow-hidden">
         {/* Background image */}
         <div className="absolute inset-0" aria-hidden="true">
-          <NextImage src="/mcmillian/why_background.jpeg" alt="" fill sizes="100vw" className="object-cover" />
+          <NextImage src="/alvarez/pool_background.png" alt="" fill sizes="100vw" className="object-cover" />
         </div>
         <div className="absolute inset-0 bg-black/85" />
         <div className="absolute inset-0 bg-grid-white opacity-[0.03]" />
@@ -1008,8 +1067,8 @@ export default function McMillianJunkRemovalPage() {
               <div className="rounded-sm overflow-hidden shadow-[4px_4px_0_rgba(0,0,0,0.1)]">
                 <div className="aspect-[4/3] relative">
                   <NextImage
-                    src="/mcmillian/why_us.jpeg"
-                    alt="McMillian Junk Removal crew working"
+                    src="/pool/maintain.jpg"
+                    alt="Alvarez Pool Service team working"
                     fill
                     sizes="(max-width: 768px) 100vw, 50vw"
                     className="object-cover"
@@ -1041,19 +1100,19 @@ export default function McMillianJunkRemovalPage() {
 
             {/* Right - Content */}
             <div>
-              <p className="text-[11px] font-bold uppercase tracking-[0.2em] font-mono mb-4" style={{ color: action }}>Why McMillian Junk Removal</p>
+              <p className="text-[11px] font-bold uppercase tracking-[0.2em] font-mono mb-4" style={{ color: action }}>Why Alvarez Pool Service</p>
               <h2 className="text-3xl md:text-4xl lg:text-5xl font-black tracking-tight mb-4 text-white">
                 Affordable. Reliable.
               </h2>
               <h3 className="text-2xl md:text-3xl font-black tracking-tight mb-6 text-neutral-400 uppercase">
                 Fair Pricing Always.
               </h3>
-              <div className="text-base mb-10 leading-relaxed max-w-lg text-neutral-300 border-l-4 border-red-500 pl-5 py-3 bg-red-500/10 rounded-sm">
+              <div className="text-base mb-10 leading-relaxed max-w-lg text-neutral-300 border-l-4 border-sky-500 pl-5 py-3 bg-sky-500/10 rounded-sm">
                 <p className="italic font-medium mb-3 text-neutral-200">
-                  "I believe everyone deserves a fair price. I\'ve seen too many companies take advantage of people. That\'s not how I do business. We give you an honest quote and do the job right."
+                  &ldquo;I take pride in every pool I work on. My customers know they can count on me for honest service, fair pricing, and a pool that&apos;s always swim-ready. That&apos;s the Alvarez difference.&rdquo;
                 </p>
                 <div className="font-bold text-white uppercase tracking-widest text-[11px] font-mono">
-                  — Andre McMillian, Owner
+                  — Juan Alvarez, Owner
                 </div>
               </div>
 
@@ -1071,7 +1130,7 @@ export default function McMillianJunkRemovalPage() {
                   Request Free Estimate
                   <ArrowRight className="h-4 w-4" />
                 </button>
-                <a href={`tel:${cleanPhone}`} className="inline-flex items-center justify-center gap-2 rounded-sm px-8 py-4 text-sm font-black uppercase tracking-wide text-white border-2 border-neutral-600 hover:border-red-500 hover:text-red-500 transition-all w-full sm:w-auto">
+                <a href={`tel:${cleanPhone}`} className="inline-flex items-center justify-center gap-2 rounded-sm px-8 py-4 text-sm font-black uppercase tracking-wide text-white border-2 border-neutral-600 hover:border-sky-500 hover:text-sky-400 transition-all w-full sm:w-auto">
                   <Phone className="h-4 w-4" />
                   {config.phone}
                 </a>
@@ -1109,7 +1168,7 @@ export default function McMillianJunkRemovalPage() {
             <p className="mb-3 text-[11px] font-bold uppercase tracking-[0.2em] font-mono" style={{ color: accent }}>How It Works</p>
             <h2 className="text-4xl font-black md:text-5xl tracking-tight" style={{ color: t.textPrimary }}>Simple Process. Clean Results.</h2>
             <p className="mt-4 text-base md:text-lg font-medium max-w-2xl mx-auto leading-relaxed" style={{ color: t.textSecondary }}>
-              From first call to final haul, every step is designed to keep your property clean and the process hassle-free.
+              From your first call to a sparkling clean pool, every step is designed to make pool care simple and hassle-free.
             </p>
           </div>
 
@@ -1142,28 +1201,70 @@ export default function McMillianJunkRemovalPage() {
 
 
       {/* Project Showcase */}
-      <section id="work" className="pb-24 pt-16 overflow-hidden relative" style={{ backgroundColor: '#ffffff' }}>
+      <section id="work" className="pb-32 pt-16 overflow-hidden relative" style={{ backgroundColor: '#ffffff' }}>
         <div className="absolute inset-0 bg-grid-neutral-900 opacity-[0.02]" />
         <div className={`${shellClass} relative z-10`}>
-          <div className="flex items-center justify-between mb-12">
+          <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
             <div>
               <p className="text-[11px] font-bold uppercase tracking-[0.2em] font-mono mb-2" style={{ color: accent }}>Our Portfolio</p>
-              <h2 className="text-4xl font-black md:text-5xl uppercase tracking-tight" style={{ color: t.textPrimary }}>Recent Projects</h2>
+              <h2 className="text-4xl font-black md:text-5xl uppercase tracking-tight" style={{ color: t.textPrimary }}>Recent Pool Projects</h2>
             </div>
-            <div className="hidden md:flex gap-2">
-              <div className="h-1 w-20 rounded-full opacity-20" style={{ backgroundColor: t.textPrimary }} />
-              <div className="h-1 w-4 rounded-full" style={{ backgroundColor: action }} />
+
+            {/* Desktop Navigation Arrows */}
+            <div className="hidden md:flex gap-4">
+              <button
+                onClick={() => scrollCarousel('left')}
+                className="w-12 h-12 flex items-center justify-center rounded-full border-2 border-slate-200 text-slate-400 hover:border-sky-500 hover:text-sky-500 transition-colors focus:outline-none focus:ring-2 focus:ring-sky-500"
+                aria-label="Previous projects"
+              >
+                <ChevronLeft className="w-5 h-5" />
+              </button>
+              <button
+                onClick={() => scrollCarousel('right')}
+                className="w-12 h-12 flex items-center justify-center rounded-full border-2 border-slate-200 text-slate-400 hover:border-sky-500 hover:text-sky-500 transition-colors focus:outline-none focus:ring-2 focus:ring-sky-500"
+                aria-label="Next projects"
+              >
+                <ChevronRight className="w-5 h-5" />
+              </button>
             </div>
           </div>
-          <div className="flex overflow-x-auto pb-8 -mx-4 px-4 gap-8 snap-x md:grid md:grid-cols-2 lg:grid-cols-3 md:overflow-visible">
+
+          {/* Swipeable Carousel */}
+          <div
+            ref={carouselRef}
+            className="flex overflow-x-auto pb-8 -mx-4 px-4 gap-6 snap-x snap-mandatory scroll-smooth"
+            style={{
+              scrollbarWidth: 'none',
+              msOverflowStyle: 'none'
+            }}
+          >
+            <style jsx>{`
+              div::-webkit-scrollbar {
+                display: none;
+              }
+            `}</style>
+
             {recentJobs.map((job, i) => (
-              <ProjectCard
+              <div
                 key={`${job.title}-${i}`}
-                {...job}
-                accentColor={accent}
-                actionColor={action}
-              />
+                className="snap-start shrink-0 w-[85vw] md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)]"
+              >
+                <ProjectCard
+                  {...job}
+                  accentColor={accent}
+                  actionColor={action}
+                />
+              </div>
             ))}
+          </div>
+
+          {/* Mobile Swipe Indicator */}
+          <div className="flex justify-center mt-2 md:hidden">
+            <div className="flex gap-2">
+              <div className="h-1.5 w-8 rounded-full bg-sky-500" />
+              <div className="h-1.5 w-2 rounded-full bg-slate-200" />
+              <div className="h-1.5 w-2 rounded-full bg-slate-200" />
+            </div>
           </div>
         </div>
       </section>
@@ -1174,7 +1275,7 @@ export default function McMillianJunkRemovalPage() {
         <div className="absolute bottom-0 left-0 right-0 h-1.5 z-20" style={{ backgroundColor: action }} />
         <div className="absolute inset-0" aria-hidden="true">
           <NextImage
-            src="/mcmillian/reviews.jpeg"
+            src="/alvarez/pool_background.png"
             alt="Customer Reviews Background"
             fill
             sizes="100vw"
@@ -1301,18 +1402,18 @@ export default function McMillianJunkRemovalPage() {
       </section>
 
       {/* CTA Section - Construction Zone */}
-      <section id="home-cta" className="py-16 relative" style={{ backgroundColor: '#111111' }}>
+      <section id="home-cta" className="py-16 relative" style={{ backgroundColor: '#0c1829' }}>
         <div className="absolute top-0 left-0 right-0 h-1.5" style={{ backgroundColor: action }} />
         <div className={`${shellClass} flex flex-col gap-6 md:flex-row md:items-center md:justify-between`}>
           <div>
             <h2 className="text-3xl font-black tracking-tight text-white md:text-5xl uppercase">
-              Get Your <span style={{ color: accent }}>Free</span> Junk Removal Estimate
+              Get Your <span style={{ color: accent }}>Free</span> Pool Service Estimate
             </h2>
             <p className="mt-3 text-lg font-semibold text-white/95">
-              Junk removal, demolition, hoarder cleanouts, and more — done right and priced fair.
+              Pool maintenance, repairs, equipment installation — expert care at fair prices.
             </p>
             <p className="mt-2 text-sm font-mono tracking-widest uppercase text-white/70">
-              Serving Harris County, Galveston County, Sugar Land, Fort Bend, and Cypress 24/7.
+              Serving Houston, Bellaire, Pearland, Memorial, The Heights & Meyerland.
             </p>
           </div>
           <div className="flex flex-col gap-3 sm:flex-row sm:flex-shrink-0">
@@ -1348,24 +1449,24 @@ export default function McMillianJunkRemovalPage() {
             <div className="space-y-6">
               <div className="flex items-center gap-3">
                 <NextImage
-                  src="/mcmillian/mcmill-logo.png"
-                  alt="McMillian Junk Removal Logo"
-                  width={734}
-                  height={1068}
+                  src="/pool/alvarez_pool_logo.svg"
+                  alt="Alvarez Pool Service Logo"
+                  width={1255}
+                  height={955}
                   unoptimized
                   className="h-14 w-auto object-contain"
                 />
                 <div>
-                  <div className="text-lg font-black uppercase tracking-tight leading-none text-white">McMILLIAN</div>
-                  <div className="text-lg font-black uppercase tracking-tight leading-none" style={{ color: action }}>JUNK REMOVAL</div>
+                  <div className="text-lg font-black uppercase tracking-tight leading-none text-white">ALVAREZ</div>
+                  <div className="text-lg font-black uppercase tracking-tight leading-none" style={{ color: action }}>POOL SERVICE</div>
                 </div>
               </div>
               <p className="max-w-sm text-sm leading-relaxed text-neutral-400">
-                Houston&apos;s trusted junk removal company. Affordable pricing, reliable crews, and a commitment to leaving your space clean and clutter-free.
+                Houston&apos;s trusted pool service company. Reliable maintenance, fast repairs, and a commitment to keeping your water clean, clear, and swim-ready.
               </p>
               <div className="flex items-center gap-5 pt-1">
                 <div className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-wider text-neutral-500">
-                  <ShieldCheck className="h-4 w-4 text-red-500" />
+                  <ShieldCheck className="h-4 w-4 text-sky-500" />
                   <span>Licensed &amp; Insured</span>
                 </div>
                 <span className="h-3 w-px bg-neutral-700" />
@@ -1383,12 +1484,12 @@ export default function McMillianJunkRemovalPage() {
                 <h4 className="mb-5 text-[11px] font-black uppercase tracking-[0.15em] text-white">Services</h4>
                 <ul className="space-y-3 text-sm text-neutral-400">
                   {[
-                    'Junk Removal',
-                    'Demolition',
-                    'Hoarder Cleanouts',
-                    'Storage Clean Out',
-                    'Appliance Removal',
-                    'Construction Cleanup',
+                    'Pool Maintenance',
+                    'Pool Repair',
+                    'Green Pool Recovery',
+                    'Pump & Filter Service',
+                    'Equipment Installation',
+                    'Chemical Balancing',
                   ].map(item => (
                     <li key={item}>
                       <a href="#services" className="transition-colors hover:text-white">{item}</a>
@@ -1402,12 +1503,12 @@ export default function McMillianJunkRemovalPage() {
                 <h4 className="mb-5 text-[11px] font-black uppercase tracking-[0.15em] text-white">Areas We Serve</h4>
                 <ul className="space-y-3 text-sm text-neutral-400">
                   {[
-                    'Harris County',
-                    'Galveston County',
-                    'Sugar Land',
-                    'Fort Bend',
-                    'Cypress',
-                    'Greater Houston',
+                    'Houston',
+                    'Bellaire',
+                    'Pearland',
+                    'Memorial',
+                    'The Heights',
+                    'Meyerland',
                   ].map(area => (
                     <li key={area} className="transition-colors hover:text-white">{area}</li>
                   ))}
@@ -1420,12 +1521,12 @@ export default function McMillianJunkRemovalPage() {
               <h4 className="text-[11px] font-black uppercase tracking-[0.15em] text-white">Get In Touch</h4>
 
               <a href={`tel:${cleanPhone}`} className="flex items-center gap-3 group">
-                <div className="flex h-10 w-10 items-center justify-center rounded-full bg-red-600 shrink-0">
+                <div className="flex h-10 w-10 items-center justify-center rounded-full bg-sky-600 shrink-0">
                   <Phone className="h-4 w-4 text-white" />
                 </div>
                 <div>
-                  <div className="text-xl font-black text-white group-hover:text-red-400 transition-colors">{config.phone}</div>
-                  <div className="text-[10px] font-bold uppercase tracking-wider text-neutral-500">Available 24/7</div>
+                  <div className="text-xl font-black text-white group-hover:text-sky-400 transition-colors">{config.phone}</div>
+                  <div className="text-[10px] font-bold uppercase tracking-wider text-neutral-500">Mon–Sun 9 AM – 6 PM</div>
                 </div>
               </a>
 
@@ -1465,7 +1566,7 @@ export default function McMillianJunkRemovalPage() {
 
       <div className="fixed bottom-4 left-0 right-0 z-40 px-4 md:hidden">
         <div className="mx-auto flex max-w-md gap-3 rounded-sm p-3 shadow-[4px_4px_0_rgba(0,0,0,0.1)] backdrop-blur-md" style={{ backgroundColor: '#111111', border: `1px solid ${accent}` }}>
-          <a href={`tel:${cleanPhone}`} className="flex flex-1 items-center justify-center gap-2 rounded px-3 py-3 text-sm font-black uppercase tracking-wide transition-all hover:bg-white/5 text-white"><Phone className="h-4 w-4 text-red-500" />Call</a>
+          <a href={`tel:${cleanPhone}`} className="flex flex-1 items-center justify-center gap-2 rounded px-3 py-3 text-sm font-black uppercase tracking-wide transition-all hover:bg-white/5 text-white"><Phone className="h-4 w-4 text-sky-400" />Call</a>
           <button type="button" className="flex-1 rounded px-3 py-3 text-sm font-black text-white uppercase tracking-wide shadow-[2px_2px_0_rgba(0,0,0,0.1)] transition-all" style={{ backgroundColor: accent }} onClick={scrollToQuote}>Get Quote</button>
         </div>
       </div>

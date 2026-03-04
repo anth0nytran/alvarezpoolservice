@@ -24,38 +24,39 @@ const monoFont = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://mcmillianjunkremoval.com'),
-  title: "Affordable Junk Removal & Demolition in Houston, TX | McMillian Junk Removal",
-  description: "Houston's trusted junk removal, demolition, and cleanout service. Same-day pickup. Residential & commercial. Serving Harris County, Sugar Land, Cypress, Fort Bend & Galveston County. Free estimates — call (832) 721-6206.",
+  metadataBase: new URL('https://alvarezpoolservice.com'),
+  title: "Pool Maintenance & Repair in Houston, TX | Alvarez Pool Service",
+  description: "Houston's trusted pool maintenance & repair service. 12+ years experience, 5-star rated. Serving Houston, Bellaire, Pearland, Memorial, The Heights & Meyerland. Free estimates — call (832) 489-8941.",
+  keywords: ['pool maintenance houston', 'pool repair houston tx', 'pool service near me', 'pool cleaning houston', 'pool pump repair', 'green pool recovery houston', 'pool equipment installation', 'pool service bellaire tx', 'pool service pearland', 'swimming pool repair near me', 'alvarez pool service'],
   alternates: {
     canonical: '/',
   },
   openGraph: {
-    title: "Affordable Junk Removal & Demolition | McMillian Junk Removal — Houston TX",
-    description: "Fair pricing. Fast service. We haul it all. Junk removal, demolition, hoarder cleanouts, appliance removal & more. Free estimates — call or text anytime.",
-    url: 'https://mcmillianjunkremoval.com',
-    siteName: 'McMillian Junk Removal',
+    title: "Pool Maintenance & Repair | Alvarez Pool Service — Houston TX",
+    description: "Expert pool care you can count on. Weekly maintenance, repairs, equipment installation & more. Fast response. Free estimates — call or text anytime.",
+    url: 'https://alvarezpoolservice.com',
+    siteName: 'Alvarez Pool Service',
     locale: 'en_US',
     type: 'website',
     images: [
       {
-        url: '/mcmillian/mcmill-logo.png',
-        width: 734,
-        height: 1068,
-        alt: 'McMillian Junk Removal — Affordable Junk Hauling in Houston TX',
+        url: '/pool/home_hero.jpg',
+        width: 1366,
+        height: 1025,
+        alt: 'Alvarez Pool Service — Trusted Pool Maintenance in Houston TX',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: "Houston Junk Removal & Demolition | McMillian Junk Removal",
-    description: "24/7 junk removal, demolition, and cleanout services for Houston and surrounding areas. Fair pricing, same-day service, free estimates.",
-    images: ['/mcmillian/mcmill-logo.png'],
+    title: "Houston Pool Maintenance & Repair | Alvarez Pool Service",
+    description: "Professional pool maintenance, repair, and equipment services for Houston and surrounding areas. Fast response, free estimates.",
+    images: ['/pool/home_hero.jpg'],
   },
   icons: {
-    icon: '/mcmillian/mcmill-logo.png',
-    shortcut: '/mcmillian/mcmill-logo.png',
-    apple: '/mcmillian/mcmill-logo.png',
+    icon: '/pool/alvarez_pool_logo.svg',
+    shortcut: '/pool/alvarez_pool_logo.svg',
+    apple: '/pool/alvarez_pool_logo.svg',
   },
 };
 
@@ -76,12 +77,12 @@ export default function RootLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "LocalBusiness",
-              "name": "McMillian Junk Removal",
-              "image": "https://mcmillianjunkremoval.com/mcmillian/mcmill-logo.png",
-              "@id": "https://mcmillianjunkremoval.com",
-              "url": "https://mcmillianjunkremoval.com",
-              "telephone": "+18327216206",
-              "description": "Affordable junk removal, demolition, hoarder house cleanouts, appliance removal, and construction cleanup for residential and commercial clients in Houston and surrounding areas. 24/7 same-day service and free estimates.",
+              "name": "Alvarez Pool Service",
+              "image": "https://alvarezpoolservice.com/pool/alvarez_pool_logo.svg",
+              "@id": "https://alvarezpoolservice.com",
+              "url": "https://alvarezpoolservice.com",
+              "telephone": "+18324898941",
+              "description": "Professional pool maintenance, repair, and equipment services for residential clients in Houston and surrounding areas. Fast response and free estimates.",
               "address": {
                 "@type": "PostalAddress",
                 "addressLocality": "Houston",
@@ -95,31 +96,35 @@ export default function RootLayout({
               },
               "areaServed": [
                 { "@type": "City", "name": "Houston" },
-                { "@type": "City", "name": "Sugar Land" },
-                { "@type": "City", "name": "Cypress" },
-                { "@type": "City", "name": "Katy" },
+                { "@type": "City", "name": "Bellaire" },
                 { "@type": "City", "name": "Pearland" },
-                { "@type": "City", "name": "Pasadena" },
-                { "@type": "City", "name": "Missouri City" },
-                { "@type": "County", "name": "Harris County" },
-                { "@type": "County", "name": "Fort Bend County" },
-                { "@type": "County", "name": "Galveston County" }
+                { "@type": "City", "name": "Memorial" },
+                { "@type": "City", "name": "The Heights" },
+                { "@type": "City", "name": "Meyerland" }
               ],
+              "aggregateRating": {
+                "@type": "AggregateRating",
+                "ratingValue": "5.0",
+                "reviewCount": "20",
+                "bestRating": "5"
+              },
               "openingHoursSpecification": {
                 "@type": "OpeningHoursSpecification",
                 "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-                "opens": "00:00",
-                "closes": "23:59"
+                "opens": "09:00",
+                "closes": "18:00"
               },
               "priceRange": "$$",
               "hasOfferCatalog": {
                 "@type": "OfferCatalog",
-                "name": "Junk Removal & Demolition Services",
+                "name": "Pool Maintenance & Repair Services",
                 "itemListElement": [
-                  { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Junk Removal" } },
-                  { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Demolition Services" } },
-                  { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Hoarder House Clean-Out" } },
-                  { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Appliance Removal" } }
+                  { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Pool Maintenance" } },
+                  { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Pool Repair" } },
+                  { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Equipment Installation" } },
+                  { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Green Pool Recovery" } },
+                  { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Pump & Filter Service" } },
+                  { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Chemical Balancing" } }
                 ]
               }
             })
@@ -131,9 +136,9 @@ export default function RootLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "WebSite",
-              "name": "McMillian Junk Removal",
-              "alternateName": ["McMillian Junk Removal Houston", "McMillianJunkRemoval.com"],
-              "url": "https://mcmillianjunkremoval.com"
+              "name": "Alvarez Pool Service",
+              "alternateName": ["Alvarez Pool Service Houston", "AlvarezPoolService.com"],
+              "url": "https://alvarezpoolservice.com"
             })
           }}
         />
@@ -161,6 +166,6 @@ export default function RootLayout({
       >
         {children}
       </body>
-    </html >
+    </html>
   );
 }

@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
             allow: '/',
             disallow: '/api/',
         },
-        sitemap: 'https://mcmillianjunkremoval.com/sitemap.xml',
+        sitemap: 'https://alvarezpoolservice.com/sitemap.xml',
     };
 }
